@@ -28,7 +28,7 @@ jobs:
           --health-interval 5s --health-timeout 5s --health-retries 10
 
     env:
-      DATABASE_URL: jdbc:postgresql://localhost:5432/postgres_
+      DATABASE_URL: jdbc:postgresql://localhost:5432/postgres
       DATABASE_USER: postgres        
       DATABASE_PASSWORD: postgres
       JWT_SECRET: ${{ secrets.JWT_SECRET }}
